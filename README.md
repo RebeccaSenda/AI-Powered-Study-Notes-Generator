@@ -253,10 +253,3 @@ The complete project source code is available in this GitHub repository:
 
 https://github.com/RebeccaSenda/AI-Powered-Study-Notes-Generator
 
-Group Members
-1. Ali Mohamoud Ahmed
-2. Takunda Muchena
-3. Tanya Munyimani
-4. Rebecca Senda
-5. Raheem Raheel
-6. Zoni Islam
